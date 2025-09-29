@@ -52,9 +52,10 @@ const features = [
         <Badge className="rounded-full">Express.js</Badge>
         <Badge className="rounded-full">Firebase</Badge>
         <Badge className="rounded-full">Jwt</Badge>
+        <Badge className="rounded-full">Bcrpyt</Badge>
       </div>
     ),
-    description: "Rent a car or put your own car for rent.",
+    description: "Rent a car or put your own car for rent. This project features a login/sign up account, you can also login using Google.",
     href: "https://car-rental-20.vercel.app/",
     href2: "https://github.com/Jatin010700/car-rental-2.0",
     cta: "Website",
@@ -69,7 +70,7 @@ const features = [
       <Image src={getVue} alt="" width={25} height={25}/>
     ),
     name: "Online Shop",
-    description: "A simple E-commerce website. Still work in progress",
+    description: "A simple E-commerce website. Still work in progress. Note: Site is not made to be responsive, please view on desktop.",
     techStack: (
       <div className=" md:flex hidden gap-1 flex-wrap">
         <Badge className="rounded-full">Vite</Badge>
