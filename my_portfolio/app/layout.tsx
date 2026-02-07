@@ -13,11 +13,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Jatin Oomajee – Front-End Web Developer Portfolio",
-  description: "Portfolio of Jatin Oomajee, Front-End Web Developer from Mauritius specializing in React, JavaScript, and modern web development.",
+  title: "Jatin Oomajee – Web Developer Portfolio",
+  description: "Portfolio of Jatin Oomajee, Web Developer from Mauritius specializing in React, JavaScript, and modern web development.",
   openGraph: {
     title: "Jatin Oomajee – Web Developer Portfolio",
-    description: "Personal portfolio of Jatin Oomajee showcasing projects and skills in front-end development.",
+    description: "Personal portfolio of Jatin Oomajee showcasing projects and skills in web development.",
     url: "https://jatinoomajee.com",
     siteName: "Jatin Oomajee Portfolio",
     type: "website",
