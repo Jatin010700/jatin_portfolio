@@ -89,12 +89,12 @@ const BentoCard = ({
 
     <div className="flex gap-2 justify-between items-center">
       <Button variant="ghost" asChild size="sm" className="pointer-events-auto rounded-full bg-black text-white">
-        <a href={href}>
+        <a href={href} target="_blank">
           {cta}
         </a>
       </Button>
       <Button variant="ghost" asChild size="sm" className="pointer-events-auto rounded-full bg-black text-white">
-        <a href={href2} className="flex justify-between items-center">
+        <a href={href2} target="_blank" className="flex justify-between items-center">
           <GitHubLogoIcon className="h-4 w-4" />
           {cta2}
         </a>
